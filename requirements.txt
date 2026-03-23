@@ -5,3 +5,9 @@ psycopg2-binary
 pydantic[email]
 python-dotenv
 alembic
+python-jose[cryptography]
+passlib[bcrypt]
+fastapi-mail
+slowapi
+cloudinary
+python-multipart
